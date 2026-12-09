@@ -1,0 +1,11 @@
+{
+  "name": "u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a 900-char, seven-day plan for the first $1,000 an AI agent can earn.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
